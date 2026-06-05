@@ -1,0 +1,6 @@
+{
+  "name": "Learn Hangul - Korean Alphabet",
+  "description": "An interactive, elegant, offline-supported web application for learning the Korean alphabet (Hangul) with native audio pronunciation, tracing guides, mock test sections, detailed statistics, dark mode, gamified trophies, and multi-device progress sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
